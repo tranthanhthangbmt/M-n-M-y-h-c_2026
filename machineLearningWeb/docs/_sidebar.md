@@ -1,5 +1,6 @@
 * [Trang chủ](/)
 * [📝 Kiểm tra giữa kỳ](docs/kiem_tra_giua_ky.md)
+* [🎓 Dự án cuối kỳ (50% - IT24M)](docs/du_an_cuoi_ky.md)
 
 * **Mục lục**
   * [CHƯƠNG 1. BỨC TRANH TỔNG QUAN VỀ HỌC MÁY](docs/chuong_01.md)
